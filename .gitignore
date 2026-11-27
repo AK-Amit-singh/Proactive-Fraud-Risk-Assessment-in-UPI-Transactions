@@ -15,3 +15,6 @@ app.log
 # OS & Editor clutter
 .DS_Store
 Thumbs.db
+
+.hintrc
+filesuse/
