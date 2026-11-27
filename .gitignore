@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Logs
+app.log
+*.log
+
+# Large Datasets (Remove this line if you want upi_fraud_dataset.csv on GitHub)
+*.csv
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
