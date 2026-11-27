@@ -13,3 +13,4 @@ tensorflow
 xgboost
 matplotlib
 seaborn
+gunicorn
